@@ -1,0 +1,13 @@
+{
+  "description": "A chat app for the Muse Charm that lets the user hold a conversation with the Liquid AI LFM2.5-350M language model running entirely on-device in the browser, with an on-screen keyboard.",
+  "entry": "client/dist/index.html",
+  "name": "LFM2 Chat",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "lfm2-chat",
+  "targets": [
+    "mobile",
+    "desktop",
+    "charm"
+  ]
+}
