@@ -58,4 +58,4 @@ LFM3-1.7B was tested on the Charm and freezes at pipeline build — a memory wal
 
 ## License
 
-The code in this repo is MIT (see LICENSE, Copyright (c) 2026 Joshua Timothy). The LFM2.5-350M model remains under Liquid AI's LFM 1.0 license; credit Liquid AI and link the model card (https://huggingface.co/LiquidAI/LFM2.5-350M) wherever you describe the model.
+The code in this repo is MIT (see LICENSE, Copyright (c) 2026 Joshua Timothy). The LFM2.5-350M model remains under Liquid AI's LFM 1.0 license; credit Liquid AI and link the model card (https://huggingface.co/LiquidAI/LFM2.5-350M) wherever you describe the model. The glass styling is adapted from Bilal Gursen's liquid-glass treatment (https://github.com/bilalgursen/liquid-glass, MIT) — keep that credit in the README.

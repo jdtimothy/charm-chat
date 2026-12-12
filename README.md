@@ -41,3 +41,8 @@ The [AGENTS.md](AGENTS.md) file explains the whole build to an AI agent — the 
 The code in this repo is released under the **MIT License** — see [LICENSE](LICENSE). Copyright (c) 2026 Joshua Timothy.
 
 The LFM2.5-350M model is a separate work by Liquid AI under its own license (see "The model" above); the MIT license here does not apply to the model, which the app downloads from Hugging Face on first use.
+
+## Credits
+
+- **Glass design** — the frosted-glass look of the app's panels, bubbles, and keys is adapted from the liquid-glass treatment by Bilal Gursen ([bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass), MIT), first tried here on a finance dashboard and then used in this app.
+- **LFM2.5-350M** — by Liquid AI; see "The model" above.
